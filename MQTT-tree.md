@@ -73,11 +73,11 @@ maybe this should be triggeed ofer an MQTT config request for menu setups and su
 
 /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
 
-**contains integer 0-255**
+**contains integer 0-1023**
 
 * 0== total empty
-* 255== 100%charged
-* danger zone is ! <120 for LIPO operated ghoust clients
+* 1023== 100%charged
+* danger zone is ! <450 for LIPO operated ghoust clients
 * might differ for batteries and NiMH reloadable batteries
 
 
