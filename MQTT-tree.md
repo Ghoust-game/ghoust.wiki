@@ -4,6 +4,7 @@
 * /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/button
 * /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/accelerometer
 * /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/gestures
+* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
 * /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/
 * /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/led
 * /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/vibro
@@ -61,6 +62,29 @@ reports orientation of the chip.
 could be used in configuration for example
 
 maybe this should be triggeed ofer an MQTT config request for menu setups and such.
+
+
+
+
+
+
+
+--
+
+/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
+
+**contains integer 0-255**
+
+* 0== total empty
+* 255== 100%charged
+* danger zone is ! <120 for LIPO operated ghoust clients
+* might differ for batteries and NiMH reloadable batteries
+
+
+
+
+
+
 
 --
 
